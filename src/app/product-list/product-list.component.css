@@ -1,0 +1,16 @@
+.material-icons {
+  width: 225px;
+  min-height: 350px;
+  box-shadow: 1px 2px 4px rgba(234, 11, 11, 0.1);
+  display: flex;
+  flex-direction: column; /* Размещаем элементы в колонку */
+  border-radius: 4px;
+  transition: 0.2s;
+  position: relative;
+}
+
+/*
+Copyright Google LLC. All Rights Reserved.
+Use of this source code is governed by an MIT-style license that
+can be found in the LICENSE file at http://angular.io/license
+*/
